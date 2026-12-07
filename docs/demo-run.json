@@ -1,0 +1,363 @@
+{
+  "proof": "0x8e7B6a2BbFDfad18A7355258cA3810ABbF25B4a4",
+  "access": "0x232191368b28eF42cf6f0dbe8018F8D8642FF7C5",
+  "steps": [
+    {
+      "name": "ReadEscrow paying ReadProof's order_0",
+      "at": "2026-12-07T19:20:55.503Z",
+      "note": {
+        "outcome": "final",
+        "why": "final; 1 transfer(s) of the token",
+        "block": 68658988,
+        "transfers": [
+          {
+            "amount": 500000,
+            "from": "0xd9ee1e081740c824f52552ce9c14e1be828d8f29",
+            "log_index": 1,
+            "to": "0xaeae4bea777d1f34e8e410b8dc32b031e013335d"
+          }
+        ],
+        "payment": {
+          "amount": 500000,
+          "block": 68658988,
+          "from": "0xd9ee1e081740c824f52552ce9c14e1be828d8f29",
+          "id": "0x355c6a7d8527d2fc99f7534d78aca78d7a51c6fde8936e496c59f85bbc912032:1",
+          "payer": "0xd879c461273bf091f15e315e5c8a9126ce9ce174",
+          "proven_at": "2026-12-07T19:20:47",
+          "to": "0xaeae4bea777d1f34e8e410b8dc32b031e013335d",
+          "token": "0x036cbd53842c5426634e7929541ec2318f3dcf7e",
+          "tx": "0x355c6a7d8527d2fc99f7534d78aca78d7a51c6fde8936e496c59f85bbc912032"
+        },
+        "is_paid_to_the_show": true
+      },
+      "txs": [
+        {
+          "who": "prover",
+          "call": "prove(\"0x355c6a7d8527d2fc99f7534d78aca78d7a51c6fde8936e496c59f85bb, \"0x036CbD53842c5426634e7929541eC2318f3dCF7e\")",
+          "value": "0",
+          "hash": "0x3b93c2cfd08385c6ea3f02df10c50c6008b4ed99eb4312253cfb8603b2618366",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"at\": \"2026-12-07T19:20:47\", \"block\": 68658988, \"block_hash\": \"0x8dacdad730f580b16c95f157bf40ca0c342ed2c2a9a5f796cd0c642bb8440413\", \"outcome\": \"final\", \"payer\": \"0xd879c461273bf091f15e315e5c8a9126ce9ce174\", \"token\": \"0x036cbd53842c5426634e7929541ec2318f3dcf7e\", \"transfers\": [{\"amount\": 500000, \"from\": \"0xd9ee1e081740c824f52552ce9c14e1be828d8f29\", \"log_index\": 1, \"to\": \"0xaeae4bea777d1f34e8e410b8dc32b031e013335d\"}], \"tx\": \"0x355c6a7d8527d2fc99f7534d78aca78d7a51c6fde8936e496c59f85bbc912032\", \"why\": \"final; 1 transfer(s) of the token\"}"
+        }
+      ]
+    },
+    {
+      "name": "ReadEscrow refunding a sponsor",
+      "at": "2026-12-07T19:21:04.158Z",
+      "note": {
+        "outcome": "final",
+        "transfers": [
+          {
+            "amount": 250000,
+            "from": "0xd9ee1e081740c824f52552ce9c14e1be828d8f29",
+            "log_index": 2,
+            "to": "0xaa722ef5d96bd56fea8320e82f1ae46d3ce52aa8"
+          }
+        ]
+      },
+      "txs": [
+        {
+          "who": "prover",
+          "call": "prove(\"0x3b3ced077638f4cb42b6c71a4461b072a7443431dc81547da15c19dac, \"0x036CbD53842c5426634e7929541eC2318f3dCF7e\")",
+          "value": "0",
+          "hash": "0x4930da2d5911a2705e15611aee487e77099be8924d746d6b238b465e516fbea5",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"at\": \"2026-12-07T19:20:56\", \"block\": 68678083, \"block_hash\": \"0x5c605e1020cd1ceaeb5eee1902c063ff57ce0371b3505682274379d3bb2f3206\", \"outcome\": \"final\", \"payer\": \"0xaa722ef5d96bd56fea8320e82f1ae46d3ce52aa8\", \"token\": \"0x036cbd53842c5426634e7929541ec2318f3dcf7e\", \"transfers\": [{\"amount\": 250000, \"from\": \"0xd9ee1e081740c824f52552ce9c14e1be828d8f29\", \"log_index\": 2, \"to\": \"0xaa722ef5d96bd56fea8320e82f1ae46d3ce52aa8\"}], \"tx\": \"0x3b3ced077638f4cb42b6c71a4461b072a7443431dc81547da15c19dace4525db\", \"why\": \"final; 1 transfer(s) of the token\"}"
+        }
+      ]
+    },
+    {
+      "name": "an approval moves no USDC",
+      "at": "2026-12-07T19:21:12.746Z",
+      "note": {
+        "outcome": "final",
+        "why": "final, but it moved none of this token"
+      },
+      "txs": [
+        {
+          "who": "prover",
+          "call": "prove(\"0xfef6f4aa902be1c92984a486c04d7616ea695643b9df4f0f57645efde, \"0x036CbD53842c5426634e7929541eC2318f3dCF7e\")",
+          "value": "0",
+          "hash": "0xf1295eabc8c85e40016816c27403650a31841990c99a6a213858e6dd5073c7e2",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"at\": \"2026-12-07T19:21:05\", \"block\": 68659332, \"block_hash\": \"0x58c0dfe9f6360823a43478271cb96cc591617f069b09fca117e5d92ff354ef71\", \"outcome\": \"final\", \"payer\": \"0xaa722ef5d96bd56fea8320e82f1ae46d3ce52aa8\", \"token\": \"0x036cbd53842c5426634e7929541ec2318f3dcf7e\", \"transfers\": [], \"tx\": \"0xfef6f4aa902be1c92984a486c04d7616ea695643b9df4f0f57645efde5636813\", \"why\": \"final, but it moved none of this token\"}"
+        }
+      ]
+    },
+    {
+      "name": "the same settlement in another token",
+      "at": "2026-12-07T19:21:21.041Z",
+      "note": {
+        "outcome": "final",
+        "why": "final, but it moved none of this token"
+      },
+      "txs": [
+        {
+          "who": "prover",
+          "call": "prove(\"0x355c6a7d8527d2fc99f7534d78aca78d7a51c6fde8936e496c59f85bb, \"0x4200000000000000000000000000000000000006\")",
+          "value": "0",
+          "hash": "0x362ff2190cbb1f95418120d4dceacdc955ed6d117bd80ccaa6ec8ab6ca9ca6db",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"at\": \"2026-12-07T19:21:13\", \"block\": 68658988, \"block_hash\": \"0x8dacdad730f580b16c95f157bf40ca0c342ed2c2a9a5f796cd0c642bb8440413\", \"outcome\": \"final\", \"payer\": \"0xd879c461273bf091f15e315e5c8a9126ce9ce174\", \"token\": \"0x4200000000000000000000000000000000000006\", \"transfers\": [], \"tx\": \"0x355c6a7d8527d2fc99f7534d78aca78d7a51c6fde8936e496c59f85bbc912032\", \"why\": \"final, but it moved none of this token\"}"
+        }
+      ]
+    },
+    {
+      "name": "a transaction that does not exist",
+      "at": "2026-12-07T19:21:30.145Z",
+      "note": {
+        "outcome": "not_found",
+        "why": "no operator knows this transaction"
+      },
+      "txs": [
+        {
+          "who": "prover",
+          "call": "prove(\"0x1933b135c0ac39a4becf020f48aab1f514afdc6d0ae9a42bdbb33e559, \"0x036CbD53842c5426634e7929541eC2318f3dCF7e\")",
+          "value": "0",
+          "hash": "0x92da1fa585b3bf902e2045ad28a752307c89677678cbdea4d2ae8a019f576c6a",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"at\": \"2026-12-07T19:21:22\", \"outcome\": \"not_found\", \"token\": \"0x036cbd53842c5426634e7929541ec2318f3dcf7e\", \"tx\": \"0x1933b135c0ac39a4becf020f48aab1f514afdc6d0ae9a42bdbb33e559503542c\", \"why\": \"no operator knows this transaction\"}"
+        }
+      ]
+    },
+    {
+      "name": "a final result cannot be proven again",
+      "at": "2026-12-07T19:21:38.041Z",
+      "note": {
+        "refused": "already proven: final"
+      },
+      "txs": [
+        {
+          "who": "prover",
+          "call": "prove(\"0x355c6a7d8527d2fc99f7534d78aca78d7a51c6fde8936e496c59f85bb, \"0x036CbD53842c5426634e7929541eC2318f3dCF7e\")",
+          "value": "0",
+          "hash": "0xdd0699d5ebc5505f5efa162aac6dca0e74f9dbf09540f9b8b22e9f3013dddfc5",
+          "status": "ACCEPTED",
+          "exec": "ERROR",
+          "refused": "already proven: final"
+        }
+      ]
+    },
+    {
+      "name": "pay the merchant on Base: the price, and an underpayment",
+      "at": "2026-12-07T19:21:40.527Z",
+      "note": {
+        "paid": "0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4fe453af",
+        "under": "0x9ba18d9e8787f4e6671f96570571b9889b93f97f0629e3f92ff1013b8a2df575",
+        "from": "0xAa722eF5d96bD56feA8320E82f1Ae46D3cE52aa8",
+        "to": "0xAeae4beA777d1F34e8e410b8DC32B031E013335d"
+      },
+      "txs": []
+    },
+    {
+      "name": "right after paying: not final yet",
+      "at": "2026-12-07T19:21:49.396Z",
+      "note": {
+        "outcome": "pending",
+        "why": "the block is not safe yet"
+      },
+      "txs": [
+        {
+          "who": "prover",
+          "call": "prove(\"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4, \"0x036CbD53842c5426634e7929541eC2318f3dCF7e\")",
+          "value": "0",
+          "hash": "0x595a6017e97dd537cccc3d40a71a8becbe4495e61c8ea7142308140c468ea475",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"at\": \"2026-12-07T19:21:41\", \"outcome\": \"pending\", \"token\": \"0x036cbd53842c5426634e7929541ec2318f3dcf7e\", \"tx\": \"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4fe453af\", \"why\": \"the block is not safe yet\"}"
+        }
+      ]
+    },
+    {
+      "name": "redeeming before the proof is final is refused",
+      "at": "2026-12-07T19:21:57.289Z",
+      "note": {
+        "refused": "PaymentProof has no final payment with this id: prove the transaction first"
+      },
+      "txs": [
+        {
+          "who": "buyer",
+          "call": "redeem(\"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4)",
+          "value": "0",
+          "hash": "0xf83735bfcf1d6f59002984f2144e9f6d05b5b1d484ea0b93588f5592f979ba35",
+          "status": "ACCEPTED",
+          "exec": "ERROR",
+          "refused": "PaymentProof has no final payment with this id: prove the transaction first"
+        }
+      ]
+    },
+    {
+      "name": "prove both payments once Base finalizes them",
+      "at": "2026-12-07T19:26:32.049Z",
+      "note": {
+        "paid": {
+          "outcome": "final",
+          "attempts": 3,
+          "transfers": [
+            {
+              "amount": 50000,
+              "from": "0xaa722ef5d96bd56fea8320e82f1ae46d3ce52aa8",
+              "log_index": 16,
+              "to": "0xaeae4bea777d1f34e8e410b8dc32b031e013335d"
+            }
+          ]
+        },
+        "under": {
+          "outcome": "final",
+          "attempts": 1,
+          "transfers": [
+            {
+              "amount": 10000,
+              "from": "0xaa722ef5d96bd56fea8320e82f1ae46d3ce52aa8",
+              "log_index": 0,
+              "to": "0xaeae4bea777d1f34e8e410b8dc32b031e013335d"
+            }
+          ]
+        }
+      },
+      "txs": [
+        {
+          "who": "prover",
+          "call": "prove(\"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4, \"0x036CbD53842c5426634e7929541eC2318f3dCF7e\")",
+          "value": "0",
+          "hash": "0xaa070f7a9e0da403abb6ea06947c33d0375fe0060e83e26d87df166eb579014a",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"at\": \"2026-12-07T19:22:58\", \"outcome\": \"pending\", \"token\": \"0x036cbd53842c5426634e7929541ec2318f3dcf7e\", \"tx\": \"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4fe453af\", \"why\": \"the block is not safe yet\"}"
+        },
+        {
+          "who": "prover",
+          "call": "prove(\"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4, \"0x036CbD53842c5426634e7929541eC2318f3dCF7e\")",
+          "value": "0",
+          "hash": "0x1bf02783161e6acb4cad5148ae210076a88e1228226860358f401184c10e0a73",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"at\": \"2026-12-07T19:24:37\", \"outcome\": \"pending\", \"token\": \"0x036cbd53842c5426634e7929541ec2318f3dcf7e\", \"tx\": \"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4fe453af\", \"why\": \"the block is not safe yet\"}"
+        },
+        {
+          "who": "prover",
+          "call": "prove(\"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4, \"0x036CbD53842c5426634e7929541eC2318f3dCF7e\")",
+          "value": "0",
+          "hash": "0xd0e95d86aac9f229c7dc6636357a1f4e5204cadd8f93cb749399ee37c46d0864",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"at\": \"2026-12-07T19:26:16\", \"block\": 68747151, \"block_hash\": \"0x27aea789e4c56855d0a295644930ad5b4111aa570ee9e4e69c2d42e6dab8cd65\", \"outcome\": \"final\", \"payer\": \"0xaa722ef5d96bd56fea8320e82f1ae46d3ce52aa8\", \"token\": \"0x036cbd53842c5426634e7929541ec2318f3dcf7e\", \"transfers\": [{\"amount\": 50000, \"from\": \"0xaa722ef5d96bd56fea8320e82f1ae46d3ce52aa8\", \"log_index\": 16, \"to\": \"0xaeae4bea777d1f34e8e410b8dc32b031e013335d\"}], \"tx\": \"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4fe453af\", \"why\": \"final; 1 transfer(s) of the token\"}"
+        },
+        {
+          "who": "prover",
+          "call": "prove(\"0x9ba18d9e8787f4e6671f96570571b9889b93f97f0629e3f92ff1013b8, \"0x036CbD53842c5426634e7929541eC2318f3dCF7e\")",
+          "value": "0",
+          "hash": "0x2f0725e128428f770b73d1102393afbef4c5b0aafda943fdac5c7353ff920d74",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "{\"at\": \"2026-12-07T19:26:24\", \"block\": 68747158, \"block_hash\": \"0x59ee6c366b2180e7ad9943f8a28302c3e70be06f7102e47232638dfa1f22ecd8\", \"outcome\": \"final\", \"payer\": \"0xaa722ef5d96bd56fea8320e82f1ae46d3ce52aa8\", \"token\": \"0x036cbd53842c5426634e7929541ec2318f3dcf7e\", \"transfers\": [{\"amount\": 10000, \"from\": \"0xaa722ef5d96bd56fea8320e82f1ae46d3ce52aa8\", \"log_index\": 0, \"to\": \"0xaeae4bea777d1f34e8e410b8dc32b031e013335d\"}], \"tx\": \"0x9ba18d9e8787f4e6671f96570571b9889b93f97f0629e3f92ff1013b8a2df575\", \"why\": \"final; 1 transfer(s) of the token\"}"
+        }
+      ]
+    },
+    {
+      "name": "someone else cannot redeem the buyer's payment",
+      "at": "2026-12-07T19:26:39.873Z",
+      "note": {
+        "refused": "only the account that paid can redeem the payment"
+      },
+      "txs": [
+        {
+          "who": "stranger",
+          "call": "redeem(\"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4)",
+          "value": "0",
+          "hash": "0xee822380c64ab6ae45efc7a8609d5b13a72cf2a58815dbb2d9bfb4fa9d025d00",
+          "status": "ACCEPTED",
+          "exec": "ERROR",
+          "refused": "only the account that paid can redeem the payment"
+        }
+      ]
+    },
+    {
+      "name": "an underpayment is refused",
+      "at": "2026-12-07T19:26:47.823Z",
+      "note": {
+        "refused": "the payment is below the price"
+      },
+      "txs": [
+        {
+          "who": "buyer",
+          "call": "redeem(\"0x9ba18d9e8787f4e6671f96570571b9889b93f97f0629e3f92ff1013b8)",
+          "value": "0",
+          "hash": "0x7d8df889d3196d148178d02b1683c4641e77a87b0a7a2378c0cb1b62930ae1c0",
+          "status": "ACCEPTED",
+          "exec": "ERROR",
+          "refused": "the payment is below the price"
+        }
+      ]
+    },
+    {
+      "name": "the buyer redeems the payment for a pass",
+      "at": "2026-12-07T19:26:56.414Z",
+      "note": {
+        "until": "2027-01-06T19:26:49",
+        "has_pass": true
+      },
+      "txs": [
+        {
+          "who": "buyer",
+          "call": "redeem(\"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4)",
+          "value": "0",
+          "hash": "0x8571118d021b96236910f2130ff427ffef1794a6ebe6c6d6afda9e978bc281ba",
+          "status": "ACCEPTED",
+          "exec": "SUCCESS",
+          "returned": "2027-01-06T19:26:49"
+        }
+      ]
+    },
+    {
+      "name": "the same payment cannot be redeemed twice",
+      "at": "2026-12-07T19:27:04.462Z",
+      "note": {
+        "refused": "this payment was already redeemed"
+      },
+      "txs": [
+        {
+          "who": "buyer",
+          "call": "redeem(\"0x6edebd6cf0570a6c2eb74716a33cea9515ec63c514c8da003fc5b56d4)",
+          "value": "0",
+          "hash": "0x4c6a92da1d584d555e7682ff80467a41a7c46f4c3595a770427d75861643af33",
+          "status": "ACCEPTED",
+          "exec": "ERROR",
+          "refused": "this payment was already redeemed"
+        }
+      ]
+    },
+    {
+      "name": "stats",
+      "at": "2026-12-07T19:27:05.358Z",
+      "note": {
+        "proof": {
+          "head": "safe",
+          "outcomes": {
+            "failed": 0,
+            "final": 6,
+            "not_found": 1,
+            "pending": 3,
+            "unreadable": 0
+          },
+          "payments": 4,
+          "proofs": 7
+        },
+        "access": {
+          "proof": "0x8e7B6a2BbFDfad18A7355258cA3810ABbF25B4a4",
+          "token": "0x036cbd53842c5426634e7929541ec2318f3dcf7e",
+          "merchant": "0xaeae4bea777d1f34e8e410b8dc32b031e013335d",
+          "price": 50000,
+          "pass_days": 30,
+          "sold": 1
+        }
+      },
+      "txs": []
+    }
+  ]
+}
